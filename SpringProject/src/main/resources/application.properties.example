@@ -1,0 +1,24 @@
+spring.application.name=Projet_Dev
+
+# Copier ce fichier en "application.properties" (ignore par git) et remplir les valeurs.
+
+# Base de donnees PostgreSQL
+spring.datasource.url=jdbc:postgresql://HOST:5432/postgres?sslmode=require
+spring.datasource.username=VOTRE_USER
+spring.datasource.password=VOTRE_MOT_DE_PASSE
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# JPA / Hibernate
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+
+server.port=8082
+
+# CORS : origines autorisees (frontend Angular)
+app.cors.allowed-origins=http://localhost:4200
+
+# JWT
+ahlem.app.jwtSecret=CHANGER_PAR_UNE_LONGUE_CLE_SECRETE
+ahlem.app.jwtExpirationMs=3600000
+ahlem.app.jwtRefreshExpirationMs=86400000
